@@ -1,8 +1,8 @@
 {
     "name": "harryonline/eztagfeed",
-    "version": "1.0",
+    "version": "0.0.0.1",
     "description": "HarryOnline - eztagfeed",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "HarryOnline",
@@ -12,6 +12,7 @@
     "license": "GPL-2.0",
     "minimum-stability": "stable",
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "eztagfeed"
     }
 }

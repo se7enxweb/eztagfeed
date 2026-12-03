@@ -37,3 +37,5 @@ Suppose you have the following tag structure, with the ID in brackets.
 /tagfeed/tag/2 or /tagfeed/tag/Netherlands will give an RSS feed of items tagged with Netherlands  
 /tagfeed/tree/2 or /tagfeed/tree/Netherlands will give an RSS feed of items tagged with Netherlands, Amsterdam or The Hague.  
 /tagfeed/tree/1 or /tagfeed/tree/Europe will also include the items tagged with Europe, Croatia or Bol  
+
+**Official status:** Officially Approved for Exponential 6.

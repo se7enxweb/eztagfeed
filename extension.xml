@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ Tag Feed</name>
-        <version>//autogentag//</version>
+        <version>0.0.0.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) © 2016 HarryOnline, HarryOnline All rights reserved.</copyright>
         <license>//EZP_LICENSE//</license>
         <info_url>http://projects.ez.no/eztagfeed</info_url>
