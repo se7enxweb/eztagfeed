@@ -11,7 +11,7 @@ class eztagfeedInfo
     public static function info()
     {
         return array( 'Name' => "eztagfeed",
-                      'Version' => "0.0.0.1",
+                      'Version' => "0.0.0.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) harryonline; Copyright (C) 2026 7x",
                       'License' => "as stated by the original authors",

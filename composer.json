@@ -1,7 +1,7 @@
 {
-    "name": "harryonline/eztagfeed",
-    "version": "0.0.0.1",
-    "description": "HarryOnline - eztagfeed",
+    "name": "se7enxweb/eztagfeed",
+    "version": "0.0.0.2",
+    "description": "Creates RSS feeds in Exponential from eZTags tags.",
     "type": "exponential-extension",
     "authors": [
         {
